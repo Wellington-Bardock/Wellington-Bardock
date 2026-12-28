@@ -12,6 +12,11 @@ I build Angular applications and micro-frontends in the financial industry.
 ## Stack
 Angular · TypeScript · RxJS · Java · Spring Boot · Docker · Kubernetes · GitHub Actions
 
+## How I work
+- Reusable CI: lint, coverage gates, E2E and security scanning on every pull request
+- Database authorization tested automatically, not assumed
+- AI-assisted development with specs, project rules and human review
+
 ## Certifications
 AWS Certified Cloud Practitioner
 
