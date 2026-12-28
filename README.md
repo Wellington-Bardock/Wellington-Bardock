@@ -1,4 +1,4 @@
-# Hi, I'm Wellington 👋
+# Hi, I'm Wellington
 
 Senior Software Engineer focused on front-end, based in São Paulo, Brazil.
 I build Angular applications and micro-frontends in the financial industry.
