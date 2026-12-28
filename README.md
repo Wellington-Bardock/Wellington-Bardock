@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Wellington 👋
 
-<!--
-**Wellington-Bardock/Wellington-Bardock** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer focused on front-end, based in São Paulo, Brazil.
+I build Angular applications and micro-frontends in the financial industry.
 
-Here are some ideas to get you started:
+## What I work on
+- 10+ micro-frontends, including upgrades from Angular 12 to 20
+- Modern Angular: Signals, standalone, zoneless, lazy loading
+- Quality: automated tests, code review, CI/CD with GitHub Actions
+- Back-end when needed: Java / Spring Boot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Angular · TypeScript · RxJS · Java · Spring Boot · Docker · Kubernetes · GitHub Actions
+
+## Certifications
+AWS Certified Cloud Practitioner
+
+📫 [LinkedIn](https://linkedin.com/in/wellington-wlo)
