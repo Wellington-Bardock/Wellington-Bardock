@@ -10,6 +10,8 @@ I build Angular applications and micro-frontends in the financial industry.
 - Back-end when needed: Java / Spring Boot
 
 ## Stack
+[![Stack](https://skillicons.dev/icons?i=angular,ts,java,spring,docker,kubernetes,githubactions)](https://skillicons.dev)
+
 Angular · TypeScript · RxJS · Java · Spring Boot · Docker · Kubernetes · GitHub Actions
 
 ## How I work
